@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Transparency on Harry&#39;s Headspace</title>
+    <link>http://localhost:1313/tags/transparency/</link>
+    <description>Recent content in Transparency on Harry&#39;s Headspace</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 23 Nov 2025 18:39:00 -0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/transparency/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sudbury Civic Copilot</title>
+      <link>http://localhost:1313/posts/sudbury-civic-copilot/</link>
+      <pubDate>Sun, 23 Nov 2025 18:39:00 -0500</pubDate>
+      <guid>http://localhost:1313/posts/sudbury-civic-copilot/</guid>
+      <description>&lt;h1 id=&#34;building-a-civic-copilot-for-sudbury&#34;&gt;Building a Civic Copilot for Sudbury&lt;/h1&gt;
+&lt;h3 id=&#34;a-simple-tool-to-help-residents-understand-their-town-and-a-model-for-how-governments-can-make-civic-engagement-easier&#34;&gt;A simple tool to help residents understand their town and a model for how governments can make civic engagement easier&lt;/h3&gt;
+&lt;p&gt;I built the Sudbury Civic Copilot because I kept running into the same problem.&lt;br&gt;
+People want to be involved in their town, but the barrier to entry is higher than it should be.&lt;br&gt;
+Committee agendas, long PDFs, and complicated processes make it hard for anyone who is not already plugged in.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
