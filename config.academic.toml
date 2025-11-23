@@ -1,0 +1,28 @@
+baseURL = "https://hhoffman.ip-solutions.net/"
+languageCode = "en-us"
+title = "Harry's Headspace"
+theme = "hugo-PaperMod-academics"
+
+paginate = 10
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url  = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "About"
+    url  = "/about/"
+    weight = 2
+
+  [[menu.main]]
+    name = "Publications"
+    url  = "/pubs/"
+    weight = 3

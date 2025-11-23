@@ -1,0 +1,21 @@
+baseURL = "https://hhoffman.ip-solutions.net/"
+languageCode = "en-us"
+title = "Harry’s Headspace"
+theme = "newsroom"
+
+paginate = 10
+
+[params]
+  description = "Essays and commentary that didn't fit anywhere else."
+  author = "Harry Hoffman"
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    url  = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "About"
+    url  = "/about/"
+    weight = 2
